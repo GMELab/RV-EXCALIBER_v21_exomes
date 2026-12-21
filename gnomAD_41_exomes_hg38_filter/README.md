@@ -6,4 +6,4 @@ Filenames: chr1_gnomAD_41_filter.txt.gz through chr22_gnomAD_41_filter.txt.gz.
 
 Retain these files in compressed form.
 
-Public download and DOI information must be finalized before release.
+https://zenodo.org/records/25502345?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6ImE4MzNhMzdlLTk2ZjktNDAyZS1iZmVhLTI3MDYzNGMxM2EzZiIsImRhdGEiOnt9LCJyYW5kb20iOiJiY2M2MWFmYTdkYzZkZGNiMGU3YTFmMzA1NTYzODc3OSJ9.12yXmwS4JegfbNuQ_uexFEJhlOMtDJ8ndU74OfHcRmsx_dqFK-MakbON3kXbJgyfkbfERe21Q39TWFyXGjypWA 

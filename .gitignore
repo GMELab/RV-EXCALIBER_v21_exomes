@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+.Rhistory
+.RData
+default_ranking_dataset/
+gnomAD_41_exomes_hg38_filter/chr*_gnomAD_41_filter.txt.gz

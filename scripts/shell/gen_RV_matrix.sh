@@ -1,11 +1,11 @@
 #!/bin/bash
 
 #===============================================================================================================================
-# Title: get_RVBurdenMatrix_internal_rvexcaliber.clean.sh
+# Title: gen_RV_matrix.sh
 # Generate a rare variant burden matrix for your internal testing and/or ranking dataset using user defined gnomAD MAF, internal
 # MAF, and MCAP thresholds
 #
-# Migrated for hg38 + gnomAD v4.1 genomes.
+# Adapted for hg38 + gnomAD v4.1 exomes (20X).
 #===============================================================================================================================
 #    This file is part of RV-EXCALIBER.
 #
@@ -31,7 +31,7 @@
 #            genetic variants from high-throughput sequencing data. Nucleic Acids Res.
 #            2010;38(16):e164. doi:10.1093/nar/gkq603
 
-# 2. plink version 1.9;
+# 2. PLINK version 2.0;
 # reference: Chang CC, Chow CC, Tellier LC, Vattikuti S, Purcell SM, Lee JJ.
 #            Second-generation PLINK: rising to the challenge of larger and
 #            richer datasets. Gigascience. 2015;4(1):7.
@@ -145,7 +145,7 @@
 # Expected input:  can be one of < "hcc", "rcc" >
 #                  "hcc" = high-coverage coding; "rcc" = regular-coverage coding
 
-# Notes:           high coverage coding regions are defined as sites in gnomAD that have at least 10X coverage in at least 90% of individuals
+# Notes:           use the supplied 20X exome high-coverage coding-region resource.
 
 #-------------------------------------------------------------------------------------------------------------------------------
 

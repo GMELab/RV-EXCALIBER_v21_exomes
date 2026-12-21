@@ -1,9 +1,26 @@
-# gnomAD v4.1 exome FILTER resources
+# gnomAD v4.1 Exome FILTER Reference Files
 
-Twenty-two chromosome-specific gzip-compressed FILTER lookup tables on GRCh38 are required.
+The RV-EXCALIBER v2.1 exome implementation requires
+22 chromosome-specific gzip-compressed gnomAD v4.1
+exome FILTER lookup files on GRCh38/hg38.
 
-Filenames: chr1_gnomAD_41_filter.txt.gz through chr22_gnomAD_41_filter.txt.gz.
+## Download
 
-Retain these files in compressed form.
+Zenodo record:
 
-https://zenodo.org/records/25502345?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6ImE4MzNhMzdlLTk2ZjktNDAyZS1iZmVhLTI3MDYzNGMxM2EzZiIsImRhdGEiOnt9LCJyYW5kb20iOiJiY2M2MWFmYTdkYzZkZGNiMGU3YTFmMzA1NTYzODc3OSJ9.12yXmwS4JegfbNuQ_uexFEJhlOMtDJ8ndU74OfHcRmsx_dqFK-MakbON3kXbJgyfkbfERe21Q39TWFyXGjypWA 
+https://zenodo.org/records/25502345
+
+Files will be publicly accessible following release approval
+and publication of the corresponding Zenodo record.
+
+## Installation
+
+Download all 22 files and place them in this directory.
+
+Expected filenames:
+
+    chr1_gnomAD_41_filter.txt.gz
+    ...
+    chr22_gnomAD_41_filter.txt.gz
+
+Retain the files in their original compressed format.

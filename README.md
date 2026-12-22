@@ -359,8 +359,39 @@ If the ANNOVAR database directory differs from its default:
 
     export RVEX_ANNOVAR_HUMANDB="/genetics/annovar_databases/humandb"
 
-The exact source VCF reconstruction commands and resource
-distribution documentation remain to be finalized.
+### Preparing the source VCFs
+
+Download the original chromosome-specific gnomAD v4.1 exome
+sites VCFs and obtain the corresponding GRCh38 reference FASTA
+and FASTA index.
+
+The included preparation script performs PASS filtering,
+removal of spanning deletion alleles, multiallelic splitting,
+left alignment, chromosome renaming and VCF indexing.
+
+Run from the repository root:
+
+    bash scripts/shell/prepare_gnomad_exome_source_vcfs.sh \
+        /genetics/gnomad_raw_vcfs \
+        /genetics/reference/hg38.fa \
+        /genetics/gnomad_exome_source_vcfs
+
+All 22 autosomes are processed by default. Individual
+chromosome numbers can optionally be supplied as additional
+arguments.
+
+The validation used BCFtools 1.14-25-gc304cb1 and
+HTSlib 1.14-9-ge769401.
+
+The GRCh38 FASTA used for validation had the following
+SHA256 checksum:
+
+`5be01555d98347fdb3714dc84c6f77c9d8bc774adcf32c6f7a8fa06f5baf5e51`
+
+Reconstruction of chromosome 22 produced identical complete
+variant records and identical values for all nine ancestry
+allele-frequency fields when compared with the existing
+reference VCF.
 
 Raw, unprocessed gnomAD VCFs should not simply be renamed
 to satisfy this filename pattern.
@@ -442,8 +473,10 @@ The reference resources and calculation scripts have been
 checked against the internal implementation, and script
 syntax checks have been completed.
 
-The full portable end-to-end workflow and source VCF
-reconstruction documentation remain pending validation.
+The portable source VCF preparation script has been
+validated against the existing chromosome 22 reference.
+Independent end-to-end validation of the complete portable
+association workflow remains pending.
 
 The availability of iCF and gCF calculation scripts does not
 by itself establish successful calibration of a particular
